@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-29",
-  "retrieved_at": "2026-11-29T02:43:21.681645+00:00",
+  "date": "2026-11-30",
+  "retrieved_at": "2026-11-30T03:01:31.204635+00:00",
   "status": "complete",
   "window_days": 3,
   "known_arxiv_ids": 246,
@@ -8,49 +8,49 @@
   "queries_run": 8,
   "queries": [
     {
-      "query": "all:\"tool use\" AND (all:llm OR all:agent) AND submittedDate:[202611260243 TO 202611290243]",
+      "query": "all:\"tool use\" AND (all:llm OR all:agent) AND submittedDate:[202611270301 TO 202611300301]",
       "status": "complete",
       "pages": 1,
       "fetched": 0
     },
     {
-      "query": "(ti:\"web agent\" OR ti:\"gui agent\") AND submittedDate:[202611260243 TO 202611290243]",
+      "query": "(ti:\"web agent\" OR ti:\"gui agent\") AND submittedDate:[202611270301 TO 202611300301]",
       "status": "complete",
       "pages": 1,
       "fetched": 0
     },
     {
-      "query": "(ti:\"coding agent\" OR ti:\"code agent\" OR ti:\"software agent\") AND submittedDate:[202611260243 TO 202611290243]",
+      "query": "(ti:\"coding agent\" OR ti:\"code agent\" OR ti:\"software agent\") AND submittedDate:[202611270301 TO 202611300301]",
       "status": "complete",
       "pages": 1,
       "fetched": 0
     },
     {
-      "query": "all:\"multi-agent\" AND (all:llm OR all:\"language model\") AND submittedDate:[202611260243 TO 202611290243]",
+      "query": "all:\"multi-agent\" AND (all:llm OR all:\"language model\") AND submittedDate:[202611270301 TO 202611300301]",
       "status": "complete",
       "pages": 1,
       "fetched": 0
     },
     {
-      "query": "(all:\"vision-language-action\" OR all:\"embodied agent\") AND submittedDate:[202611260243 TO 202611290243]",
+      "query": "(all:\"vision-language-action\" OR all:\"embodied agent\") AND submittedDate:[202611270301 TO 202611300301]",
       "status": "complete",
       "pages": 1,
       "fetched": 0
     },
     {
-      "query": "all:\"world model\" AND (all:agent OR all:embodied) AND submittedDate:[202611260243 TO 202611290243]",
+      "query": "all:\"world model\" AND (all:agent OR all:embodied) AND submittedDate:[202611270301 TO 202611300301]",
       "status": "complete",
       "pages": 1,
       "fetched": 0
     },
     {
-      "query": "(ti:\"agent benchmark\" OR ti:\"agent safety\") AND submittedDate:[202611260243 TO 202611290243]",
+      "query": "(ti:\"agent benchmark\" OR ti:\"agent safety\") AND submittedDate:[202611270301 TO 202611300301]",
       "status": "complete",
       "pages": 1,
       "fetched": 0
     },
     {
-      "query": "(all:\"rag agent\" OR all:\"retrieval-augmented agent\") AND submittedDate:[202611260243 TO 202611290243]",
+      "query": "(all:\"rag agent\" OR all:\"retrieval-augmented agent\") AND submittedDate:[202611270301 TO 202611300301]",
       "status": "complete",
       "pages": 1,
       "fetched": 0
